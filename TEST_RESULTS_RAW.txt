@@ -1,0 +1,15 @@
+Command: npm test
+Result: PASS
+Tests: 13
+Pass: 13
+Fail: 0
+
+Command: npm run lint:backend
+Result: PASS
+Checks: node --check functions/index.js; node --check functions/domain.js
+
+Flutter/Dart analyze: NOT TESTED (SDK unavailable)
+Android APK/AAB build: NOT TESTED (Flutter SDK unavailable)
+Firestore Rules Emulator: NOT TESTED (Firebase CLI/emulator dependencies unavailable)
+Live Firebase Functions: NOT TESTED (no deployment performed)
+Production data migration: NOT RUN
